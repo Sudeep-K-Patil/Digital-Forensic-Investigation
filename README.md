@@ -1,11 +1,24 @@
 # 🛩️ Drone Forensics Investigation (DJI Phantom 3)
 
+![Status](https://img.shields.io/badge/Project-Completed-brightgreen)
+![Domain](https://img.shields.io/badge/Domain-Digital%20Forensics-blue)
+![Tools](https://img.shields.io/badge/Tools-FTK%20%7C%20Autopsy%20%7C%20ExifTool-orange)
+![Level](https://img.shields.io/badge/Level-Final%20Year-important)
+
+---
+
 ## 📌 Overview
 
-This project demonstrates a **digital forensic investigation of a DJI Phantom 3 drone**.
-The analysis is performed on a forensic image of the drone’s microSD card to extract evidence such as media files, GPS location, deleted data, and timeline of events.
+This project demonstrates a **digital forensic investigation of a DJI Phantom 3 drone** using a forensic image of its microSD card.
 
-The goal is to perform investigation while maintaining **evidence integrity** and following standard forensic procedures.
+We analyze drone data to extract:
+
+* 📍 GPS location
+* 🖼️ Media files
+* 🧩 Deleted data (file slack)
+* ⏱️ Timeline of events
+
+All analysis is performed while maintaining **forensic integrity**.
 
 ---
 
@@ -13,20 +26,22 @@ The goal is to perform investigation while maintaining **evidence integrity** an
 
 * Analyze drone data as digital evidence
 * Verify integrity using hash values (MD5, SHA1)
-* Recover images and videos from forensic image
-* Extract GPS metadata from media files
-* Identify deleted/hidden data using file slack
-* Perform timeline analysis of drone activity
+* Recover media files (JPG, MOV)
+* Extract GPS metadata
+* Identify deleted/hidden data
+* Reconstruct timeline of events
 
 ---
 
 ## 🧰 Tools Used
 
-* **FTK Imager** – Forensic image analysis
-* **ExifTool** – Metadata extraction
-* **Autopsy** – Timeline analysis
-* **Hash Tools (MD5/SHA1)** – Integrity verification
-* **Google Maps** – GPS visualization
+| Tool        | Purpose                 |
+| ----------- | ----------------------- |
+| FTK Imager  | Forensic image analysis |
+| ExifTool    | Metadata extraction     |
+| Autopsy     | Timeline analysis       |
+| Hash Tools  | Integrity verification  |
+| Google Maps | GPS visualization       |
 
 ---
 
@@ -34,23 +49,24 @@ The goal is to perform investigation while maintaining **evidence integrity** an
 
 * Source: NIST CFReDS Drone Dataset
 * Drone Model: DJI Phantom 3
-* Evidence File:
 
-  ```
-  DF001_microsd_external.001
-  ```
+**Evidence File:**
+
+```
+DF001_microsd_external.001
+```
 
 ---
 
 ## ⚙️ Methodology
 
 1. Load forensic image into FTK Imager
-2. Verify hash values to ensure evidence integrity
-3. Analyze file system and recover media files
+2. Verify hash values
+3. Recover media files
 4. Extract metadata using ExifTool
-5. Identify GPS coordinates and map location
-6. Analyze file slack for deleted data
-7. Perform timeline analysis using Autopsy
+5. Identify GPS location
+6. Analyze file slack
+7. Perform timeline analysis
 8. Generate forensic report
 
 ---
@@ -79,30 +95,41 @@ Drone → SD Card → Forensic Image → FTK Imager
 
 ## 📊 Results
 
-* ✅ Forensic image successfully analyzed
-* ✅ Hash values verified (evidence integrity maintained)
-* ✅ Media files recovered (JPG, MOV)
-* ✅ GPS coordinates extracted from metadata
-* ✅ Drone location identified using Google Maps
-* ✅ Deleted data detected in file slack
-* ✅ Timeline of events reconstructed
+* ✅ Evidence integrity verified
+* ✅ Media files recovered
+* ✅ GPS location identified
+* ✅ Deleted data detected
+* ✅ Timeline reconstructed
 
 ---
 
-## 🔍 Key Concepts
+## 📸 Screenshots
 
-* **Forensic Image (.001):** Bit-by-bit copy of storage device
-* **Hash Value:** Digital fingerprint for integrity verification
-* **Metadata:** Information like GPS, date, and time
-* **File Slack:** Hidden/deleted data in storage
-* **Timeline Analysis:** Sequence of events reconstruction
+### 🔹 FTK Evidence Analysis
+
+(Add screenshot here)
+
+### 🔹 Metadata Extraction (ExifTool)
+
+(Add screenshot here)
+
+### 🔹 GPS Location (Google Maps)
+
+(Add screenshot here)
+
+### 🔹 Timeline Analysis (Autopsy)
+
+(Add screenshot here)
 
 ---
 
-## 🎤 Demo Explanation
+## 🧠 Key Concepts
 
-This project performs forensic analysis of a drone SD card image.
-We verify evidence integrity using hash values, extract GPS metadata from media files, analyze deleted data, and reconstruct the drone’s activity timeline using forensic tools.
+* **Forensic Image (.001)** → Bit-by-bit copy
+* **Hash Value** → Evidence integrity
+* **Metadata** → GPS, time, altitude
+* **File Slack** → Deleted/hidden data
+* **Timeline Analysis** → Event reconstruction
 
 ---
 
@@ -111,11 +138,8 @@ We verify evidence integrity using hash values, extract GPS metadata from media 
 ```
 DroneForensics/
 │── Evidence/
-│   └── DF001_microsd_external.001
-│
 │── Extracted_Images/
 │── Extracted_Video/
-│── Flight_Log/
 │── Metadata/
 │── Timeline/
 │── Report/
@@ -123,10 +147,17 @@ DroneForensics/
 
 ---
 
+## 🎤 Demo Explanation
+
+This project analyzes a drone SD card forensic image.
+We verify integrity using hash values, extract GPS metadata, identify deleted data, and reconstruct drone activity timeline using forensic tools.
+
+---
+
 ## 🧾 Conclusion
 
-The project successfully demonstrates how drone data can be analyzed as digital evidence.
-Using forensic tools, we extracted GPS location, recovered files, identified deleted data, and reconstructed the sequence of drone activity.
+This project demonstrates how drone data can be used as **digital evidence**.
+It highlights forensic techniques such as metadata analysis, file recovery, and timeline reconstruction.
 
 ---
 
@@ -135,13 +166,12 @@ Using forensic tools, we extracted GPS location, recovered files, identified del
 * https://exiftool.org
 * https://www.autopsy.com
 * NIST CFReDS Dataset
-* Digital Forensics Resources
 
 ---
 
 ## 👨‍💻 Author
 
 **Ravi**
-Final Year Engineering Student
+Final Year Engineering Student 🚀
 
 ---
