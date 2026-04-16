@@ -138,10 +138,3 @@ Using forensic tools, we extracted GPS location, recovered files, identified del
 * Digital Forensics Resources
 
 ---
-
-## 👨‍💻 Author
-
-**Ravi**
-Final Year Engineering Student
-
----
